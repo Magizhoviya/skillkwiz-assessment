@@ -77,7 +77,7 @@
 ---
 
 ## 3. New Dependencies
-- **None** (PDFs were generated directly with a zero-dependency Node script; all UI icons/components use existing `lucide-react`, React 19, and Tailwind CSS).
+- **None added.** During Vercel deployment, `next` was upgraded from `15.2.4` to `^15.2.9` to resolve Vercel's `VULNERABLE_NEXTJS_VERSION` block (**CVE-2025-66478**). (PDFs were generated directly with a zero-dependency Node script; all UI icons/components use existing `lucide-react`, React 19, and Tailwind CSS.)
 
 ---
 
