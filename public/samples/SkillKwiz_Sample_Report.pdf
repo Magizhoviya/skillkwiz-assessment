@@ -1,0 +1,177 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4851 >>
+stream
+0 0.255 0.553 rg
+0 684 612 108 re f
+0.969 0.243 0.365 rg
+0 678 612 6 re f
+0.965 0.776 0.282 rg
+44 750 135 20 re f
+0 0.255 0.553 rg
+BT /F2 8.5 Tf 54 757 Td (SAMPLE REPORT) Tj ET
+1 1 1 rg
+BT /F2 20 Tf 44 720 Td (Skill Assessment Report) Tj ET
+0.765 0.875 1 rg
+BT /F1 11 Tf 44 700 Td (Verified Skills, Simplified Hiring  |  Sample Candidate Summary) Tj ET
+0.945 0.969 1 rg
+44 632 524 32 re f
+0.765 0.875 1 RG 1 w
+44 632 524 32 re S
+0 0.255 0.553 rg
+BT /F2 9 Tf 56 645 Td (SAMPLE DOCUMENT - FOR DEMONSTRATION ONLY. NO REAL PERSONAL OR COMPANY DATA.) Tj ET
+0 0.255 0.553 rg
+BT /F2 13 Tf 44 602 Td (1. Candidate & Assessment Metadata \(Fictional Sample\)) Tj ET
+0.765 0.875 1 RG 1 w
+44 596 524 0 m 568 596 l S
+0.96 0.975 0.995 rg
+44 572 524 20 re f
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 52 578 Td (Candidate Name) Tj ET
+0.25 0.25 0.25 rg
+BT /F1 10 Tf 220 578 Td (Sample Candidate \(ID: SK-DEMO-001\)) Tj ET
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 52 556 Td (Assessment Track) Tj ET
+0.25 0.25 0.25 rg
+BT /F1 10 Tf 220 556 Td (Full-Stack Software Engineering) Tj ET
+0.96 0.975 0.995 rg
+44 528 524 20 re f
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 52 534 Td (Verification Status) Tj ET
+0.25 0.25 0.25 rg
+BT /F1 10 Tf 220 534 Td (Authenticated \(Demo Sample\)) Tj ET
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 52 512 Td (Testing Environment) Tj ET
+0.25 0.25 0.25 rg
+BT /F1 10 Tf 220 512 Td (Secure Proctored Assessment Center) Tj ET
+0.96 0.975 0.995 rg
+44 484 524 20 re f
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 52 490 Td (Report Date) Tj ET
+0.25 0.25 0.25 rg
+BT /F1 10 Tf 220 490 Td (Sample Copy - Generated for Demo) Tj ET
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 52 468 Td (Overall Percentile) Tj ET
+0.25 0.25 0.25 rg
+BT /F1 10 Tf 220 468 Td (85th Percentile \(Illustrative\)) Tj ET
+0.88 0.92 0.97 rg
+410 467 110 9 re f
+0 0.659 0.91 rg
+410 467 93.5 9 re f
+0 0.255 0.553 rg
+BT /F2 9 Tf 528 468 Td (85%) Tj ET
+0 0.255 0.553 rg
+BT /F2 13 Tf 44 438 Td (2. Skill Domain Breakdown \(Sample Scores\)) Tj ET
+0.765 0.875 1 RG 1 w
+44 432 524 0 m 568 432 l S
+0.96 0.975 0.995 rg
+44 408 524 20 re f
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 52 414 Td (C# / .NET Core) Tj ET
+0.25 0.25 0.25 rg
+BT /F1 10 Tf 220 414 Td (Proficient) Tj ET
+0.88 0.92 0.97 rg
+410 413 110 9 re f
+0 0.659 0.91 rg
+410 413 96.8 9 re f
+0 0.255 0.553 rg
+BT /F2 9 Tf 528 414 Td (88%) Tj ET
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 52 392 Td (Java Programming) Tj ET
+0.25 0.25 0.25 rg
+BT /F1 10 Tf 220 392 Td (Proficient) Tj ET
+0.88 0.92 0.97 rg
+410 391 110 9 re f
+0 0.659 0.91 rg
+410 391 90.2 9 re f
+0 0.255 0.553 rg
+BT /F2 9 Tf 528 392 Td (82%) Tj ET
+0.96 0.975 0.995 rg
+44 364 524 20 re f
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 52 370 Td (SQL & Database Design) Tj ET
+0.25 0.25 0.25 rg
+BT /F1 10 Tf 220 370 Td (Advanced) Tj ET
+0.88 0.92 0.97 rg
+410 369 110 9 re f
+0 0.659 0.91 rg
+410 369 99 9 re f
+0 0.255 0.553 rg
+BT /F2 9 Tf 528 370 Td (90%) Tj ET
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 52 348 Td (Problem Solving & Logic) Tj ET
+0.25 0.25 0.25 rg
+BT /F1 10 Tf 220 348 Td (Proficient) Tj ET
+0.88 0.92 0.97 rg
+410 347 110 9 re f
+0 0.659 0.91 rg
+410 347 92.4 9 re f
+0 0.255 0.553 rg
+BT /F2 9 Tf 528 348 Td (84%) Tj ET
+0.96 0.975 0.995 rg
+44 320 524 20 re f
+0.15 0.15 0.15 rg
+BT /F2 10 Tf 52 326 Td (Code Quality & Security) Tj ET
+0.25 0.25 0.25 rg
+BT /F1 10 Tf 220 326 Td (Intermediate+) Tj ET
+0.88 0.92 0.97 rg
+410 325 110 9 re f
+0 0.659 0.91 rg
+410 325 85.8 9 re f
+0 0.255 0.553 rg
+BT /F2 9 Tf 528 326 Td (78%) Tj ET
+0 0.255 0.553 rg
+BT /F2 13 Tf 44 296 Td (3. Assessor Notes & Interpretation) Tj ET
+0.765 0.875 1 RG 1 w
+44 290 524 0 m 568 290 l S
+0.2 0.2 0.2 rg
+BT /F1 10 Tf 44 272 Td (- This is a dummy sample PDF provided to demonstrate the View Report download action.) Tj ET
+BT /F1 10 Tf 44 256 Td (- No real candidate, employer, score, or biometric identity record is represented here.) Tj ET
+BT /F1 10 Tf 44 240 Td (- In a production SkillKwiz workflow, verified reports help hiring teams compare candidates) Tj ET
+BT /F1 10 Tf 44 224 Td (  objectively and reduce lengthy early-stage technical screening interviews.) Tj ET
+BT /F1 10 Tf 44 208 Td (- For real assessments, connect this button to your authenticated backend report API.) Tj ET
+0 0.255 0.553 rg
+BT /F2 13 Tf 44 182 Td (4. Integrity & Verification Checklist \(Sample\)) Tj ET
+0.765 0.875 1 RG 1 w
+44 176 524 0 m 568 176 l S
+0.2 0.2 0.2 rg
+BT /F1 10 Tf 44 158 Td ([x] Government-approved ID check simulated \(Sample\)) Tj ET
+BT /F1 10 Tf 44 142 Td ([x] Multi-layer candidate verification workflow placeholder) Tj ET
+BT /F1 10 Tf 44 126 Td ([x] Periodic session validation indicator \(Sample\)) Tj ET
+BT /F1 10 Tf 44 110 Td ([x] Structured skill rubric aligned to role family) Tj ET
+0.82 0.85 0.9 RG 0.75 w
+44 54 m 568 54 l S
+0.42 0.45 0.5 rg
+BT /F1 8.5 Tf 44 38 Td (SkillKwiz - Verified Skills, Simplified Hiring | Demo Assessment File \(Not an Official Record\)) Tj ET
+BT /F2 8.5 Tf 472 38 Td (skillKwiz | Sample PDF) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5298
+%%EOF
